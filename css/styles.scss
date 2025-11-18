@@ -28,6 +28,29 @@ $theme-colors: map-merge($theme-colors, $custom-colors);
 
 
 .bname{
-  font-size: 25px;
+  font-size: 20px;
 
 }
+
+
+
+.guy{
+
+  width: 85px;
+  height: 70px;
+}
+
+
+.full-bleed-row {
+  width: 100vw;
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+}
+
+
+
+
+
