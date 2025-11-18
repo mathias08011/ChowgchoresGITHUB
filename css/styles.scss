@@ -3,6 +3,7 @@
 
 // 2. Include any default variable overrides here
 $link-decoration: none;
+$font-family-sans-serif: Courier New, Courier, monospace;
 
 // 3. Include remainder of required Bootstrap stylesheets
 @import "../node_modules/bootstrap/scss/variables";
@@ -22,3 +23,11 @@ $theme-colors: map-merge($theme-colors, $custom-colors);
 @import "bootstrapComponents";
 
 // 5. Du kan lave styling her...
+
+
+
+
+.bname{
+  font-size: 25px;
+
+}
