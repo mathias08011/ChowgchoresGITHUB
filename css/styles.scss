@@ -15,6 +15,7 @@ $custom-colors: (
         "lillaone": #DEB4FE,
         "lillatwo": #B766FA,
         "lillathree": #a970ff,
+        "graa": #e1e1e1,
 
 
 );
@@ -40,8 +41,29 @@ $theme-colors: map-merge($theme-colors, $custom-colors);
 }
 
 
+a:link {
+  color: #000000;
+}
+
+/* visited link */
+a:visited {
+  color: #090a09;
+}
+
+/* mouse over link */
+a:hover {
+  color: #3b3337;
+}
+
+/* selected link */
+a:active {
+  color: #111113;
+}
 
 
+.navbar{
+  font-size: 22px;
+}
 
 
 
