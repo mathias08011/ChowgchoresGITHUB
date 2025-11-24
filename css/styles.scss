@@ -38,6 +38,7 @@ $theme-colors: map-merge($theme-colors, $custom-colors);
 
 .ticket{
   font-size: 22px;
+
 }
 
 
@@ -63,6 +64,14 @@ a:active {
 
 .navbar{
   font-size: 22px;
+}
+
+
+.zknap {
+  min-height: calc(78vh - 78px - 56px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 
